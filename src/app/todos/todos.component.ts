@@ -10,7 +10,7 @@ import { FormsModule } from '@angular/forms';
 @Component({
   selector: 'app-todos',
   standalone: true,
-  imports: [HighlightCompletedTodoDirective, TodoItemComponent, FilterTodosPipe, FormsModule],
+  imports: [TodoItemComponent, FilterTodosPipe, FormsModule],
   templateUrl: './todos.component.html',
   styleUrls: ['./todos.component.css']
 })
