@@ -1,0 +1,25 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #868383;
+    box-shadow: 0 2px 4px rgba(0, 0,
+    0, 0.1);
+    padding-inline: 16px;
+    padding-block: 8px;
+    color: white;
+    /* little rounded box */
+    border-radius: 8px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+    /*change mouse pointer*/
+    cursor: pointer;
+}

@@ -1,0 +1,15 @@
+
+@if (!todoTasks().length) {
+    <h3>No pending tasks! Hurray!</h3>
+} 
+<form>
+    <label for="searchTask">Find Task:</label> <input type="text" id="searchTask" placeholder="Search Task" [(ngModel)]="searchTerm" name="searchTerm" />
+    <input type="text" placeholder="New Task" [(ngModel)]="newTaskTitle" name="newTaskTitle" />
+    <button type="button" (click)="addTask()">Add Task</button>
+</form>
+
+<ol class ="todo-list">
+    @for (task of todoTasks() | filterTodos : searchTerm();  track task.id) {
+        <app-todo-item [task]="task" (taskChanged)="updateTask($event)"></app-todo-item>
+    }
+</ol>
